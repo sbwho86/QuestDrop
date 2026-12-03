@@ -2,6 +2,8 @@
 
 같은 Wi-Fi에 연결된 Windows PC에서 Meta Quest로 파일을 전송합니다. Quest에서 받은 영상은 호환되는 미디어 플레이어로 열 수 있습니다.
 
+**[그림 사용 설명서 보기](manual/)**
+
 ## 다운로드
 
 [QuestDrop 1.2.8 릴리스](https://github.com/sbwho86/QuestDrop/releases/tag/v1.2.8)
@@ -21,6 +23,8 @@
 3. Quest 앱에서 **폴더 선택**을 눌러 내부 저장소의 **Movies** 폴더 접근을 허용합니다.
 4. Windows 앱에서 Quest를 선택하고 헤드셋에 표시된 6자리 코드를 입력해 연결합니다.
 5. Windows에서 전송 위치와 파일을 선택합니다. Quest의 수신 목록에서 완료 상태를 확인합니다.
+
+[![QuestDrop 연결 안내 예시](manual/03-pair.png)](manual/)
 
 ## 문제 해결
 
