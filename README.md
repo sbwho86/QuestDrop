@@ -11,7 +11,7 @@
 | `QuestDrop-1.2.8-Windows-x64.exe` | Windows 10(2004 이상) 또는 Windows 11 x64 |
 | `QuestDrop-1.2.8-Quest.apk` | Meta Quest |
 
-파일 하나당 최대 5GB까지 전송할 수 있습니다. 첫 설치 후에는 Quest에서 다시 페어링하고 Movies 접근을 허용합니다. Windows 실행 파일은 Authenticode 서명이 없는 휴대용 버전입니다.
+무료 버전은 파일 하나당 최대 5GB까지 전송할 수 있습니다. Pro 키가 있으면 용량 제한이 없습니다. 첫 설치 후에는 Quest에서 다시 페어링하고 Movies 접근을 허용합니다. Windows 실행 파일은 Authenticode 서명이 없는 휴대용 버전입니다.
 
 ## 설치와 연결
 
